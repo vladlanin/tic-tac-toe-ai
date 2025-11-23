@@ -1,0 +1,41 @@
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    background-color: var(--surface-color);
+    padding: 10px;
+    border-radius: 1rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.square {
+    width: 80px;
+    height: 80px;
+    background-color: var(--bg-color);
+    border-radius: 0.5rem;
+    font-size: 2.5rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.square:hover:not(:disabled) {
+    background-color: var(--surface-hover);
+}
+
+.square.x {
+    color: var(--primary-color);
+    text-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
+}
+
+.square.o {
+    color: var(--accent-color);
+    text-shadow: 0 0 10px rgba(244, 114, 182, 0.5);
+}
+
+.square.winning {
+    background-color: rgba(56, 189, 248, 0.2);
+    transform: scale(1.05);
+}
